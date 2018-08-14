@@ -8,7 +8,7 @@
 * Wikipedia https://github.com/wikimedia/wikipedia-ios
 * K-9 Mail https://github.com/k9mail/k-9
 ## Bitacora
-[Bitacora](https://github.com/adbetin/proyecto-pruebas-miso4208/wiki/Bitacora)
+[clic aquí](https://github.com/adbetin/proyecto-pruebas-miso4208/wiki/Bitacora)
 
 
 
