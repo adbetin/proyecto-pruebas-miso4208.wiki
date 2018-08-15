@@ -1,0 +1,21 @@
+## Wikipedia IOS
+### Descripción de la app bajo pruebas 
+### Contexto de ejecución del proceso de pruebas
+### infraestructura disponible herramientas a usar
+### Objetivos del proceso de pruebas
+### Funcionalidades a probar
+### Tipos y niveles de pruebas a realizar
+## Dolibarr
+### Descripción de la app bajo pruebas 
+### Contexto de ejecución del proceso de pruebas
+### infraestructura disponible herramientas a usar
+### Objetivos del proceso de pruebas
+### Funcionalidades a probar
+### Tipos y niveles de pruebas a realizar
+## Dollibar
+### Descripción de la app bajo pruebas 
+### Contexto de ejecución del proceso de pruebas
+### infraestructura disponible herramientas a usar
+### Objetivos del proceso de pruebas
+### Funcionalidades a probar
+### Tipos y niveles de pruebas a realizar
