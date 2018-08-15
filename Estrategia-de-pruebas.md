@@ -3,8 +3,9 @@
 ### Descripción de la app bajo pruebas:
 Es una aplicación ERP CRM que maneja contactos, proveedores, facturas, ordenes, inventarios agenda entre otros. Es de código abierto y esta desarrollada en php, con una base de datos ya sea en mariaDB, Postgres,MySql. La versión de php sobre la cual está realizada la aplicación es la 5.3
 ### Contexto de ejecución del proceso de pruebas
+| Concepto                          |Valor                                             |
+|-----------------------------------|--------------------------------------------------|
 | Horas persona                     | 6.5                                              |
-|                                   |
 | Horas máquina                     | 6.5                                              |
 | Infraestructura                   | Local o máquinas de aws en caso de ser requerido |
 | Presupuesto de recurso de pruebas | N/A                                              |
@@ -17,8 +18,9 @@ Niveles: sistema y aceptación.
 
 Tipo de prueba:
 
-| Método de prueba                  | Manual                                                                                  |
+| Concepto                          | Valor                                                                                   |
 |-----------------------------------|-----------------------------------------------------------------------------------------|
+| Método de prueba                  | Manual                                                                                  |
 | Objetivo de la prueba             | Primer acercamiento a la aplicación, obtención del conocimiento del manejo de la misma. |
 | Fecha de realización de la prueba | 16/08/2018                                                                              |
 | Responsable de la prueba          | David Saavedra                                                                          |
