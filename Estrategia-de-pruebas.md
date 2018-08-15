@@ -4,7 +4,7 @@
 Es una aplicación ERP CRM que maneja contactos, proveedores, facturas, ordenes, inventarios agenda entre otros. Es de código abierto y esta desarrollada en php, con una base de datos ya sea en mariaDB, Postgres,MySql. La versión de php sobre la cual está realizada la aplicación es la 5.3
 ### Contexto de ejecución del proceso de pruebas
 | Horas persona                     | 6.5                                              |
-|-----------------------------------|--------------------------------------------------|
+|                                   |
 | Horas máquina                     | 6.5                                              |
 | Infraestructura                   | Local o máquinas de aws en caso de ser requerido |
 | Presupuesto de recurso de pruebas | N/A                                              |
