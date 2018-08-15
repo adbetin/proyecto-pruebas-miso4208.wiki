@@ -1,22 +1,23 @@
- # Estrategia de pruebas
-## Wikipedia IOS
-### Descripción de la app bajo pruebas 
-### Contexto de ejecución del proceso de pruebas
-### infraestructura disponible herramientas a usar
-### Objetivos del proceso de pruebas
-### Funcionalidades a probar
-### Tipos y niveles de pruebas a realizar
+# Estrategia de pruebas
 ## Dolibarr
-### Descripción de la app bajo pruebas 
+### Descripción de la app bajo pruebas:
+Es una aplicación ERP CRM que maneja contactos, proveedores, facturas, ordenes, inventarios agenda entre otros. Es de código abierto y esta desarrollada en php, con una base de datos ya sea en mariaDB, Postgres,MySql. La versión de php sobre la cual está realizada la aplicación es la 5.3
 ### Contexto de ejecución del proceso de pruebas
-### infraestructura disponible herramientas a usar
+| Horas persona                     | 6.5                                              |
+|-----------------------------------|--------------------------------------------------|
+| Horas máquina                     | 6.5                                              |
+| Infraestructura                   | Local o máquinas de aws en caso de ser requerido |
+| Presupuesto de recurso de pruebas | N/A                                              |
 ### Objetivos del proceso de pruebas
+Pruebas exploratorias de enfoque funcional y no funcional con el fin de detectar defectos en la aplicación.
 ### Funcionalidades a probar
+Módulo de empleados y modulo de facturación.
 ### Tipos y niveles de pruebas a realizar
-## K-9 Mail
-### Descripción de la app bajo pruebas 
-### Contexto de ejecución del proceso de pruebas
-### infraestructura disponible herramientas a usar
-### Objetivos del proceso de pruebas
-### Funcionalidades a probar
-### Tipos y niveles de pruebas a realizar
+Niveles: sistema y aceptación.
+Tipo de prueba:
+| Método de prueba                  | Manual                                                                                   |
+|-----------------------------------|------------------------------------------------------------------------------------------|
+| Objetivo de la prueba             | Primer acercamiento a la aplicación, obtención  del conocimiento del manejo de la misma. |
+| Fecha de realización de la prueba | 16/08/2018                                                                               |
+| Responsable de la prueba          | David Saavedra                                                                           |
+
