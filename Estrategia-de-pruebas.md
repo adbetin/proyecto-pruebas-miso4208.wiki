@@ -20,4 +20,3 @@ Tipo de prueba:
 | Objetivo de la prueba             | Primer acercamiento a la aplicación, obtención  del conocimiento del manejo de la misma. |
 | Fecha de realización de la prueba | 16/08/2018                                                                               |
 | Responsable de la prueba          | David Saavedra                                                                           |
-
