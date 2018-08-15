@@ -14,6 +14,7 @@ Pruebas exploratorias de enfoque funcional y no funcional con el fin de detectar
 Módulo de empleados y modulo de facturación.
 ### Tipos y niveles de pruebas a realizar
 Niveles: sistema y aceptación.
+
 Tipo de prueba:
 
 | Método de prueba                  | Manual                                                                                  |
