@@ -15,8 +15,8 @@ Módulo de empleados y modulo de facturación.
 ### Tipos y niveles de pruebas a realizar
 Niveles: sistema y aceptación.
 Tipo de prueba:
-| Método de prueba                  | Manual                                                                                   |
-|-----------------------------------|------------------------------------------------------------------------------------------|
-| Objetivo de la prueba             | Primer acercamiento a la aplicación, obtención  del conocimiento del manejo de la misma. |
-| Fecha de realización de la prueba | 16/08/2018                                                                               |
-| Responsable de la prueba          | David Saavedra                                                                           |
+| Método de prueba                  | Manual                                                                                  |
+|-----------------------------------|-----------------------------------------------------------------------------------------|
+| Objetivo de la prueba             | Primer acercamiento a la aplicación, obtención del conocimiento del manejo de la misma. |
+| Fecha de realización de la prueba | 16/08/2018                                                                              |
+| Responsable de la prueba          | David Saavedra                                                                          |
