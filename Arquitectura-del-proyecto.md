@@ -1,3 +1,3 @@
 # Arquitectura del proyecto
 
-## 1. Información de aplicaciones
+### 1. Información de aplicaciones
