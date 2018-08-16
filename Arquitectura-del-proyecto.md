@@ -6,11 +6,11 @@ Se extra información relevante de las aplicaciones que serán manejadas durante
 
 * **K-9 MAIL:** Es una aplicación de correo electrónico independiente para el sistema operativo Android. Está disponible como software de Android de fuente abierta / gratuita bajo la licencia de Apache versión 2.0. Es compatible con buzones POP3 e IMAP y es compatible con IMAP IDLE para notificaciones en tiempo real. Principlamente trabaja con:
 
-* Works with IMAP, POP3 and Exchange 2003/2007 (with WebDAV) accounts
-* Folder Sync
-* Encryption with OpenKeychain support
-* Signatures
-* SD Card Storage (https://en.wikipedia.org/wiki/K-9_Mail)
+- Works with IMAP, POP3 and Exchange 2003/2007 (with WebDAV) accounts
+- Folder Sync
+- Encryption with OpenKeychain support
+- Signatures
+- SD Card Storage (https://en.wikipedia.org/wiki/K-9_Mail)
 
 
 ### 2. Roles
