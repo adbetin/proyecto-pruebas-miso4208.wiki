@@ -32,4 +32,6 @@ Se listan las herramientas actuales que serán utilizadas inicialmente en el pro
 
 
 ### 4. Diagrama de componentes
+
+![Componente IOS](proyecto-pruebas-miso4208/imagenes/componente_IOS_v1.png)
 ### 5. Diagrama de despliegues
