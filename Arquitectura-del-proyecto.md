@@ -33,23 +33,23 @@ Se listan las herramientas actuales que serán utilizadas inicialmente en el pro
 
 ### 4. Diagrama de componentes
 
-Componente WEB
+_**Componente WEB**_<br>
 ![Componente Web](https://github.com/adbetin/proyecto-pruebas-miso4208/blob/master/imagenes/componente_web_v1.png)
 
-Componente Android
+_**Componente Android**_<br>
 ![Componente Android](https://github.com/adbetin/proyecto-pruebas-miso4208/blob/master/imagenes/componente_android_v1.png)
 
-Componente IOS
+_**Componente IOS**_<br>
 ![Componente IOS](https://github.com/adbetin/proyecto-pruebas-miso4208/blob/master/imagenes/componente_IOS_v1.png)
 
 ### 5. Diagrama de despliegues
 
-Despligue WEB
+_**Despligue WEB**_<br>
 ![Despliegue WEB](https://github.com/adbetin/proyecto-pruebas-miso4208/blob/master/imagenes/despliegue_web_v1.png)
 
-Despligue Android
+_**Despligue Android**_<br>
 ![Despliegue Android](https://github.com/adbetin/proyecto-pruebas-miso4208/blob/master/imagenes/despliegue_android_v1.png)
 
-Despligue IOS
+_**Despligue IOS**_<br>
 ![Despliegue IOS](https://github.com/adbetin/proyecto-pruebas-miso4208/blob/master/imagenes/despliegue_ios_v1.png)
 
