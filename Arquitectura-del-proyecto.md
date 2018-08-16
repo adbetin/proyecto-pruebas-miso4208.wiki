@@ -1,3 +1,3 @@
 # Arquitectura del proyecto
 
-gkkjgjghjgjhj
+## 1. Información de aplicaciones
