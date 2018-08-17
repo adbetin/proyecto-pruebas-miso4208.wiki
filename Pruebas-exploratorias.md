@@ -8,8 +8,6 @@ Pruebas exploratorias de enfoque funcional y no funcional con el fin de detectar
 | Id | Descripción | Resultado |
 |----|-------------|-----------|
 |  1 |Administración de empleado: Se realizan las configuraciones requeridas para la creación, listado, edición y eliminación de empleados <br /> Se realizan los siguientes casos de prueba<br /> 
-1. |esperado|
-|  2 |Presionar con toda la mano|esperado|
 
 ### Requerimientos no funcionales
 
