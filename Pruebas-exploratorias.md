@@ -6,9 +6,9 @@ Pruebas exploratorias de enfoque funcional y no funcional con el fin de detectar
 
 ### Resultados
 | Id | Descripción | Casos de prueba | Comportamiento | Resultado |
-|----|-------------|-----------|
-|  1 |Creación de empleado|esperado|
-|  2 |Presionar con toda la mano|esperado|
+|----|-------------|-----------|-----------|-----------|
+|  1 |Creación de empleado|esperado|-----------|-----------|
+|  2 |Presionar con toda la mano|esperado|-----------|-----------|
 
 
 ### Anexos
