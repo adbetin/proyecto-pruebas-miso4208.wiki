@@ -7,10 +7,7 @@ Pruebas exploratorias de enfoque funcional y no funcional con el fin de detectar
 ### Resultados
 | Id | Descripción | Resultado |
 |----|-------------|-----------|
-|  1 |Creación de empleado
--> Se 
-
-|esperado|
+|  1 |Creación de empleado <br/>|esperado|
 |  2 |Presionar con toda la mano|esperado|
 
 ### Requerimientos no funcionales
