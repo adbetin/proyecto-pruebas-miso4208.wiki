@@ -5,11 +5,15 @@ Andres Betin
 Pruebas exploratorias de enfoque funcional y no funcional con el fin de detectar defectos en la aplicación, específicamente módulo de empleados y modulo de facturación.
 
 ### Resultados
-| Id | Descripción | Casos de prueba | Comportamiento | Resultado |
-|----|-------------|-----------|-----------|-----------|
-|  1 |Creación de empleado|esperado|-----------|-----------|
-|  2 |Presionar con toda la mano|esperado|-----------|-----------|
+| Id | Descripción | Resultado |
+|----|-------------|-----------|
+|  1 |Creación de empleado
+-> Se 
 
+|esperado|
+|  2 |Presionar con toda la mano|esperado|
+
+### Requerimientos no funcionales
 
 ### Anexos
 1. Creación de empleados
