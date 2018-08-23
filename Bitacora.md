@@ -6,3 +6,4 @@
 |15/08/2018|Estrategia de pruebas exploratorias realizada|David Saavedra|
 |16/08/2018|Se realiza el diseño de la arquitectura de las aplicaciones a realizar pruebas exploratorias|Rafael Medrano|
 |16/08/2018|Se realiza el proceso de instalación de las aplicaciones seleccionadas en cada uno de los dispositivos. Se obtienen imágenes y se describe cada uno de los módulos seleccionados|Andres Betin, David Saavedra|
+|22/08/2018|Reunión de asignación de tareas semana 2 | David Saavedra|
