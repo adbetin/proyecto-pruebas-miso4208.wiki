@@ -8,3 +8,4 @@
 |16/08/2018|Se realiza el proceso de instalación de las aplicaciones seleccionadas en cada uno de los dispositivos. Se obtienen imágenes y se describe cada uno de los módulos seleccionados|Andres Betin, David Saavedra|
 |22/08/2018|Reunión de asignación de tareas semana 2 | David Saavedra|
 |23/08/2018|Realización de la estrategia de pruebas | David Saavedra|
+|23/08/2018|Primeros diagramas de la arquitectura E2E | David Saavedra|
