@@ -22,5 +22,5 @@ Tipo de prueba:
 |-----------------------------------|-----------------------------------------------------------------------------------------|
 | Método de prueba                  | Computarizada utilizando Cypress                                                                                  |
 | Objetivo de la prueba             | Busqueda de errores en la integración de funcionalidades |
-| Fecha de realización de la prueba | 25/08/2018                                                                              |
+| Fecha de realización de la prueba | 24/08/2018                                                                              |
 | Responsable de la prueba          | Andrés Betin                                                                         |
