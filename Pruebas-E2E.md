@@ -65,3 +65,12 @@ El funcionamiento del sistema en la nube con la plataforma heroku, genera grados
 9. Ver reporte comportamiento pagos: --> [Script](https://github.com/adbetin/proyecto-pruebas-miso4208/blob/master/Pruebas_e2e/CasosdePruebas/cypress_generar_reporte.js)
 
 ![Ver reporte comportamiento pagos](https://github.com/adbetin/proyecto-pruebas-miso4208/blob/master/Pruebas_e2e/imagenes/cypress_generar_reporte.png)
+
+#### Conclusiones y decisiones arquitecturales: 
+1. Inicialmente se contemplaron dos tester web pero durante la ejecución de las pruebas fue requerido un tercer Tester Web para finalizar las pruebas correctamente.
+2. Fueron añadidas 2 pruebas adicionales (Ver listado de borradores de factura,Ver reporte comportamiento pagos ) a las contempladas en la estrategia de pruebas esto con el fin de  verificar la latencia con la arquitectura propuesta.
+3. Del total de 9 pruebas falló una ( Creación borrador de factura ) debido a la falta de un componente en la versión suministrada en github. 
+4. Con la aplicación en HEROKU la latencia aumentó significativamente lo cual llevó a aumentar los tiempos de espera para la ejecución de los scripts, hasta 10 segundos de espera.
+5. Una decisión de arquitectura es migrar posteriormente a la plataforma AWS (Amazon) esto debido a que en HEROKU tomó más del tiempo planeado realizar las configuración de la plataforma DOLIBARR.
+
+
