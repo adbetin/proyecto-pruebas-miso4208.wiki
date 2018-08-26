@@ -9,3 +9,6 @@
 |22/08/2018|Reunión de asignación de tareas semana 2 | David Saavedra|
 |23/08/2018|Realización de la estrategia de pruebas | David Saavedra|
 |23/08/2018|Primeros diagramas de la arquitectura E2E | David Saavedra|
+|25/08/2018|Prueba creación factura en Cypress | David Saavedra|
+|25/08/2018|Prueba listado facturas| David Saavedra|
+|25/08/2018|Prueba generación factura | David Saavedra|
