@@ -1,7 +1,10 @@
 ## Dolibarr ERP/CRM
 ### Tester
 Andres Betin
+<br>
 David Saavedra
+<br>
+Rafael Medrano
 
 ### Objetivo
 Pruebas E2E de enfoque funcional con el fin de detectar defectos en la aplicación, específicamente módulo de recursos humanos (RH), módulo financiero y módulo CRM.
