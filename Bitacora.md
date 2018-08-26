@@ -13,3 +13,9 @@
 |25/08/2018|Prueba creación factura en Cypress | David Saavedra|
 |25/08/2018|Prueba listado facturas| David Saavedra|
 |25/08/2018|Prueba generación factura | David Saavedra|
+|25/08/2018|Prueba generación de reporte facturas facturas| David Saavedra|
+|25/08/2018|Prueba de creación de terceros | Andrés Betín |
+|25/08/2018|Modificación de la arquitectura planteada y estrategía de pruebas | Rafael Medrano|
+|25/08/2018|Se realizaron las siguientes pruebas <br>1. Listar factura (Webdriver.io)<br>2. Listar terceros (Webdriver.io)<br>3. Ver detalle tercero (Webdriver.io)<br>4. Login fallido (cypress)<br>5. Login correcto (cypress)| Rafael Medrano|
+|26/08/2018|Unificar y compactar resultados de pruebas finales | Rafael Medrano|
+
