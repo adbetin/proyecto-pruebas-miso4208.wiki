@@ -10,6 +10,7 @@
 |23/08/2018|Realización de la estrategia de pruebas | David Saavedra|
 |23/08/2018|Primeros diagramas de la arquitectura E2E | David Saavedra|
 |24/08/2018|Montaje Dolibarr en heroku. La aplicación en la rama develop del repositorio github, presenta fallos principalmente en el proceso de instalación. Es necesario modificar archivos del código php para que la aplicación funcione correctamente. Se termina el montaje el 25 de agosto a las 10:30 de la mañana. Es necesario agregar configuración adicional para las rutas de archivos estáticos.| Andrés Betín|
+|25/08/2018|Prueba creación tercero en Cypress | Andrés Betín|
 |25/08/2018|Prueba creación factura en Cypress | David Saavedra|
 |25/08/2018|Prueba listado facturas| David Saavedra|
 |25/08/2018|Prueba generación factura | David Saavedra|
