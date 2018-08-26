@@ -8,7 +8,7 @@ Es una aplicación ERP CRM que maneja contactos, proveedores, facturas, ordenes,
 | Horas persona                     | 2.5                                              |
 | Horas máquina                     | 2.5                                              |
 | Infraestructura                   | Local o máquinas de aws en caso de ser requerido |
-| Presupuesto de recurso de pruebas |$100000                                           |
+| Presupuesto de recurso de pruebas |$250000 por persona                                           |
 ### Objetivos del proceso de pruebas
 Pruebas E2E testing para evaluar la combinación de funcionalidades tiene congruencia con los criterios de aceptación, con el objetivo de encontrar errores
 ### Módulos a probar 
@@ -30,6 +30,13 @@ Tipo de prueba:
 | Concepto                          | Valor                                                                                   |
 |-----------------------------------|-----------------------------------------------------------------------------------------|
 | Método de prueba                  | Computarizada utilizando Cypress                                                                                  |
-| Objetivo de la prueba             | Busqueda de errores en la integración de funcionalidades |
+| Objetivo de la prueba             | Búsqueda de errores en la integración de funcionalidades |
 | Fecha de realización de la prueba | 24/08/2018                                                                              |
 | Responsable de la prueba          | Andrés Betin                                                                         |
+
+| Concepto                          | Valor                                                                                   |
+|-----------------------------------|-----------------------------------------------------------------------------------------|
+| Método de prueba                  | Computarizada utilizando Cypress                                                                                  |
+| Objetivo de la prueba             | Búsqueda de errores en la integración de funcionalidades |
+| Fecha de realización de la prueba | 25/08/2018                                                                              |
+| Responsable de la prueba          | David Saavedra                                                                         |
