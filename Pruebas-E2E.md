@@ -25,16 +25,30 @@ El funcionamiento del sistema en la nube con la plataforma heroku, genera grados
 
 ### Anexos
 
-1. Login fallido
+1. Login fallido : --> [Script](https://github.com/adbetin/proyecto-pruebas-miso4208/blob/master/Pruebas_e2e/CasosdePruebas/cypress_login_fallido.js)
 
-2. Login correcto
+![Login fallido](https://github.com/adbetin/proyecto-pruebas-miso4208/blob/master/Pruebas_e2e/imagenes/cypress_login_fallido.png)
 
-3. Creación de terceros
+2. Login correcto : --> [Script](https://github.com/adbetin/proyecto-pruebas-miso4208/blob/master/Pruebas_e2e/CasosdePruebas/cypress_login_correcto.js)
 
-4. Creación borrador de factura
+![Login correcto](https://github.com/adbetin/proyecto-pruebas-miso4208/blob/master/Pruebas_e2e/imagenes/cypress_login_correcto.png)
 
-5. Visualizar listado de terceros
+3. Creación de terceros: --> [Script](https://github.com/adbetin/proyecto-pruebas-miso4208/blob/master/Pruebas_e2e/CasosdePruebas/cypress_creacion_tercero.js)
 
-6. Ver listado de borradores de factura
+![Creación de terceros](https://github.com/adbetin/proyecto-pruebas-miso4208/blob/master/Pruebas_e2e/imagenes/cypress_creacion_tercero.png)
 
-7. Ver detalle de un cliente o tercero
+4. Creación borrador de factura: --> [Script](https://github.com/adbetin/proyecto-pruebas-miso4208/blob/master/Pruebas_e2e/CasosdePruebas/cypress_crear_factura.js)
+
+![Creación borrador de factura](https://github.com/adbetin/proyecto-pruebas-miso4208/blob/master/Pruebas_e2e/imagenes/cypress_crear_factura.png)
+
+5. Visualizar listado de terceros: --> [Script](https://github.com/adbetin/proyecto-pruebas-miso4208/blob/master/Pruebas_e2e/CasosdePruebas/webdriver_listar_terceros.js)
+
+![Visualizar listado de terceros](https://github.com/adbetin/proyecto-pruebas-miso4208/blob/master/Pruebas_e2e/imagenes/webdriver_lista_terceros.png)
+
+6. Ver listado de borradores de factura: --> [Script](https://github.com/adbetin/proyecto-pruebas-miso4208/blob/master/Pruebas_e2e/CasosdePruebas/webdriver_listar_factura.spec.js)
+
+![listado de borradores de factura](https://github.com/adbetin/proyecto-pruebas-miso4208/blob/master/Pruebas_e2e/imagenes/webdriver_listar_factura.png)
+
+7. Ver detalle de un cliente o tercero: --> [Script](https://github.com/adbetin/proyecto-pruebas-miso4208/blob/master/Pruebas_e2e/CasosdePruebas/webdriver_ver_detalle_tercero.js)
+
+![Ver detalle de un cliente o tercero](https://github.com/adbetin/proyecto-pruebas-miso4208/blob/master/Pruebas_e2e/imagenes/webdriver_ver_detalle_tercero.png)
