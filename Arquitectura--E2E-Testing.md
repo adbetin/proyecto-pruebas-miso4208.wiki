@@ -28,8 +28,8 @@ Tester web : Usuario encargado de ejecutar pruebas bajo el ambiente local utiliz
 ## 4. Casos de prueba
 | Herramienta       | Funcionalidad |
 |-------------------|---------------------------------------------------------------------------------------------------------------------------------------------------|
-| Cypress  | 1. Login fallido<br>2. Login correcto<br>3. Creación de Terceros<br>4. Creación de borrador de factura  |
-| Webdriver.io |  5. Listado de terceros. <br> 6. Ver listado de borradores de factura. <br> 7. Ver detalle de tercero.
+| Cypress  | 1. Login fallido (Módulo RH)<br>2. Login correcto (Módulo RH)<br>3. Creación de Terceros (Módulo CRM)<br>4. Creación de borrador de factura (Módulo Financiero)  |
+| Webdriver.io |  5. Listado de terceros. (Módulo Terceros)<br> 6. Ver listado de borradores de factura. (Módulo Financiero)<br> 7. Ver detalle de tercero. (Módulo Terceros)
 
 ## 5. Diagrama módulos principales Dolibarr ERP/CRM
 
