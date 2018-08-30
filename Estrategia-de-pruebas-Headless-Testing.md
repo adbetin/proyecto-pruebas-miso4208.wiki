@@ -14,6 +14,10 @@ Es una aplicación ERP CRM que maneja contactos, proveedores, facturas, ordenes,
 ### Objetivos del proceso de pruebas
 Headless testing para evaluar la validez de las funcionalidades sin necesidad de utilizar la interfaz gráfica, con el fin de disminuir latencia innecesaria. Específicamente se revisaran los casos en los que se construyen interfaces básicas (sin modificaciones utilizando librerías como jquery) desde el servidor y respuestas a solicitudes get/post.
 
+### Navegadores Headless a utilizar
+1. Headless Chrome.<br>
+2. Mozilla in Headless Mode.
+
 ### Módulos a probar 
 1. Módulo de Terceros.<br>
 2. Módulo financiero.<br>
