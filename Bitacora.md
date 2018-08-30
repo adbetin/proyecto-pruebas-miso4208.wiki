@@ -19,4 +19,5 @@
 |25/08/2018|Modificación de la arquitectura planteada y estrategía de pruebas | Rafael Medrano|
 |25/08/2018|Se realizaron las siguientes pruebas <br>1. Listar factura (Webdriver.io)<br>2. Listar terceros (Webdriver.io)<br>3. Ver detalle tercero (Webdriver.io)<br>4. Login fallido (cypress)<br>5. Login correcto (cypress)| Rafael Medrano|
 |26/08/2018|Unificar y compactar resultados de pruebas finales | Rafael Medrano|
+|29/08/2018|Definición estrategia de pruebas Headless Testing| Andrés Betín|
 
