@@ -25,6 +25,7 @@ De igual manera se realizó la instalación del API WebDriver.io y SeleniumServe
 | Herramienta       | Especificaciones                                                                                                                                  |
 |-------------------|---------------------------------------------------------------------------------------------------------------------------------------------------|
 | Servidor Cypress  | Mac OS 10.9+ (Mavericks+), 64bit Ubuntu 12.04+, Fedora 21, Debian 8, 64-bit  Windows Min 4GB RAM Google chrome Java NPM Acceso a internet Cypress |
+| Servidor WerbDriver.io  | Mac OS 10.9+ (Mavericks+), 64bit Ubuntu 12.04+, Fedora 21, Debian 8, 64-bit  Windows Min 4GB RAM Google chrome Java NPM Acceso a internet webDriver SeleniumStandAlone Chrome|
 | Servidor Dolibarr |  Windows 7 o superiorPHP 5.3.0 Postgres 8.1.4 LAMPP  Debe estar en red con servidor Cypress Min 1GHz CPU 50 GB HDD                                |
 
 ## 3. Roles
