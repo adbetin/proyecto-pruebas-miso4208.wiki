@@ -41,11 +41,11 @@ Tester web : Usuario encargado de ejecutar pruebas bajo el ambiente local utiliz
 
 ## 6. Diagrama de componentes
 
-![Diagrama de componentes](https://github.com/adbetin/proyecto-pruebas-miso4208/blob/master/Arquitectura%20E2E%20testing/DiagramaComponentes.png)
+![Diagrama de componentes](https://github.com/adbetin/proyecto-pruebas-miso4208/blob/master/Headless/arquitectura%201.PNG)
 
 ## 7. Diagrama de despliegue
 
-![Despliegue](https://github.com/adbetin/proyecto-pruebas-miso4208/blob/master/Arquitectura%20E2E%20testing/DiagramaDespliegue.png)
+![Despliegue](https://github.com/adbetin/proyecto-pruebas-miso4208/blob/master/Headless/arquitectura%202.PNG)
 
 ## 8. Infraestructura
 
