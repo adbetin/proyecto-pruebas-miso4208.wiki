@@ -12,7 +12,8 @@ Instalado bajo la base de datos Postgres 9.6, PHP 7.0 y servidor Apache 2.4 Sumi
 <br>
 Para los usuarios TESTER WEB se instaló la herramienta CYPRESS TESTING 3.5 teniendo en cuenta los requerimientos técnicos mencionados. 
 
-![Cypress Testing](https://github.com/adbetin/proyecto-pruebas-miso4208/blob/master/Arquitectura%20E2E%20testing/cypress-graph.png)
+![Cypress Testing](https://github.com/adbetin/proyecto-pruebas-miso4208/blob/master/Headless/cypress.PNG)
+![Cypress Testing](https://github.com/adbetin/proyecto-pruebas-miso4208/blob/master/Headless/WEBDRIVER.PNG)
 
 
 De igual manera se realizó la instalación del API WebDriver.io y SeleniumServer como segunda herramienta de pruebas utilizando la configuración headless que se presenta a continuación.
