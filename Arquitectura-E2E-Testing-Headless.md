@@ -14,7 +14,12 @@ Para los usuarios TESTER WEB se instaló la herramienta CYPRESS TESTING 3.5 teni
 
 ![Cypress Testing](https://github.com/adbetin/proyecto-pruebas-miso4208/blob/master/Arquitectura%20E2E%20testing/cypress-graph.png)
 
-De igual manera se realizó la instalación del API WebDriver.io y SeleniumServer como segunda herramienta de pruebas.
+### Importante en el caso headless el navegador usado por cypress es electron
+
+De igual manera se realizó la instalación del API WebDriver.io y SeleniumServer como segunda herramienta de pruebas utilizando la configuración headless que se presenta a continuación.
+ chromeOptions: {
+      args: [ "--headless", "--disable-gpu", "--window-size=800,600" ]
+    }
 
 ## 2. Requerimientos técnicos
 | Herramienta       | Especificaciones                                                                                                                                  |
@@ -28,7 +33,7 @@ Tester web : Usuario encargado de ejecutar pruebas bajo el ambiente local utiliz
 ## 4. Casos de prueba
 | Herramienta       | Funcionalidad |
 |-------------------|---------------------------------------------------------------------------------------------------------------------------------------------------|
-| Cypress  | 1. Login fallido (Módulo RH)<br>2. Login correcto (Módulo RH)<br>3. Creación de Terceros (Módulo CRM)<br>4. Creación de borrador de factura (Módulo Financiero)  |
+| Cypress-cli  | 1. Login fallido (Módulo RH)<br>2. Login correcto (Módulo RH)<br>3. Creación de Terceros (Módulo CRM)<br>4. Creación de borrador de factura (Módulo Financiero)  |
 | Webdriver.io |  5. Listado de terceros. (Módulo Terceros)<br> 6. Ver listado de borradores de factura. (Módulo Financiero)<br> 7. Ver detalle de tercero. (Módulo Terceros)
 
 ## 5. Diagrama módulos principales Dolibarr ERP/CRM
