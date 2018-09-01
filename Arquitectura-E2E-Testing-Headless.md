@@ -51,7 +51,7 @@ Tester web : Usuario encargado de ejecutar pruebas bajo el ambiente local utiliz
 
 ## 8. Infraestructura
 
-![Infraestructura](https://github.com/adbetin/proyecto-pruebas-miso4208/blob/master/Arquitectura%20E2E%20testing/DiagramaEstructura.png)
+![Infraestructura](https://github.com/adbetin/proyecto-pruebas-miso4208/blob/master/Headless/infra.PNG)
 
 
 
