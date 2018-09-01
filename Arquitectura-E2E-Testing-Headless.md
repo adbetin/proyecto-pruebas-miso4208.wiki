@@ -14,7 +14,6 @@ Para los usuarios TESTER WEB se instaló la herramienta CYPRESS TESTING 3.5 teni
 
 ![Cypress Testing](https://github.com/adbetin/proyecto-pruebas-miso4208/blob/master/Arquitectura%20E2E%20testing/cypress-graph.png)
 
-### Importante en el caso headless el navegador usado por cypress es electron
 
 De igual manera se realizó la instalación del API WebDriver.io y SeleniumServer como segunda herramienta de pruebas utilizando la configuración headless que se presenta a continuación.
  chromeOptions: {
