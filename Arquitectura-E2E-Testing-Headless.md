@@ -53,11 +53,11 @@ Tester web : Usuario encargado de ejecutar pruebas bajo el ambiente local utiliz
 
 ![Infraestructura](https://github.com/adbetin/proyecto-pruebas-miso4208/blob/master/Headless/infra.PNG)
 
-## 9. Diagrama componentes Solución de Testing
+## 9. Diagrama componentes Solución de Testing (TESTING APP)
 
 ![Infraestructura](https://github.com/adbetin/proyecto-pruebas-miso4208/blob/master/Headless/componentesApp.png)
 
-## 10. Diagrama de despliegue de Solución de Testing
+## 10. Diagrama de despliegue de Solución de Testing (TESTING APP)
 
 ![Infraestructura](https://github.com/adbetin/proyecto-pruebas-miso4208/blob/master/Headless/despliegueApp.png)
 
