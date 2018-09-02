@@ -62,6 +62,9 @@ Tester web : Usuario encargado de ejecutar pruebas bajo el ambiente local utiliz
 ![Infraestructura](https://github.com/adbetin/proyecto-pruebas-miso4208/blob/master/Headless/despliegueApp.png)
 
 
+## 11. Mockup (TESTING APP)
+
+![Mockup](https://github.com/adbetin/proyecto-pruebas-miso4208/blob/master/Headless/mockup.png)
 
 
 
