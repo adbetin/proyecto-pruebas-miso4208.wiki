@@ -28,7 +28,7 @@ Headless testing para evaluar la validez de las funcionalidades sin necesidad de
 |-------------------|---------------------------------------------------------------------------------------------------------------------------------------------------|
 | Cypress  | 1. Carga Correcta formulario Login.  (Módulo RH)<br>2. Login Correcto.  (Módulo RH)<br>3. Login Fallido.  (Módulo RH)<br>4. Creación de terceros.  <br>5. Creación de borrador de factura. (Módulo Financiero)  |
 | Webdriver.io |  6. Listado de terceros. (Módulo CRM)<br> 7. Ver listado de borradores de factura. (Módulo Financiero)<br> 8. Ver detalle de tercero. (Módulo CRM)<br> 9. Ver detalle borrador de factura. (Módulo Financiero)
-| Protactor |  10. Creación de contactos. (Módulo CRM)<br>11. Listado de Contactos. (Módulo CRM)<br>12. Listado de Clientes. (Módulo CRM)<br>13. Listado de Pagos. (Módulo Financiero)<br>
+<br>
 
 ### Tipos y niveles de pruebas a realizar
 Niveles: sistema y aceptación.
@@ -41,13 +41,6 @@ Tipo de prueba:
 | Objetivo de la prueba             | Búsqueda de errores en la integración de funcionalidades |
 | Fecha de realización de la prueba | 30/08/2018                                                                              |
 | Responsable de la prueba          | David Savedra                                                                         |
-
-| Concepto                          | Valor                                                                                   |
-|-----------------------------------|-----------------------------------------------------------------------------------------|
-| Método de prueba                  | Headless Testing utilizando Webdriver.Io                                                                                  |
-| Objetivo de la prueba             | Búsqueda de errores en la integración de funcionalidades |
-| Fecha de realización de la prueba | 30/08/2018                                                                              |
-| Responsable de la prueba          | Rafael medrano                                                                         |
 
 | Concepto                          | Valor                                                                                   |
 |-----------------------------------|-----------------------------------------------------------------------------------------|
