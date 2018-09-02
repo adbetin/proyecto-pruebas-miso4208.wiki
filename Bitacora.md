@@ -21,4 +21,6 @@
 |26/08/2018|Unificar y compactar resultados de pruebas finales | Rafael Medrano|
 |29/08/2018|Definición estrategia de pruebas Headless Testing| Andrés Betín|
 |30/08/2018|Definición Arquitectura de pruebas Headless Testing| David Saavedra|
+|31/08/2018|Modificación de Arquitectura de pruebas Headless Testing| Rafael Medrano|
+|31/08/2018|Creación de documento de reporte Sprint 1| Rafael Medrano|
 
