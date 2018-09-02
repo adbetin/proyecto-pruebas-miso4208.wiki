@@ -24,15 +24,15 @@ El funcionamiento del sistema en la nube con la plataforma heroku, genera grados
 
 ### Anexos
 
-1. Login correcto : --> [Script](https://github.com/adbetin/proyecto-pruebas-miso4208/blob/master/Pruebas_e2e/CasosdePruebas/cypress_login_correcto.js)
+1. Login correcto : --> [Script](https://github.com/adbetin/proyecto-pruebas-miso4208/blob/master/Headless/1_rrhh_spec.js)
 
-2. Creación de terceros: --> [Script](https://github.com/adbetin/proyecto-pruebas-miso4208/blob/master/Pruebas_e2e/CasosdePruebas/cypress_creacion_tercero.js)
+2. Creación de terceros: --> [Script](https://github.com/adbetin/proyecto-pruebas-miso4208/blob/master/Headless/3_tercero_spec.js)
 
-3. Creación borrador de factura: --> [Script](https://github.com/adbetin/proyecto-pruebas-miso4208/blob/master/Pruebas_e2e/CasosdePruebas/cypress_crear_factura.js)
+3. Creación borrador de factura: --> [Script](https://github.com/adbetin/proyecto-pruebas-miso4208/blob/master/Headless/2_invoice_spec.js)
 
-4. Ver listado de borradores de factura: --> [Script](https://github.com/adbetin/proyecto-pruebas-miso4208/blob/master/Pruebas_e2e/CasosdePruebas/cypress_lista_factura.js)
+4. Ver listado de borradores de factura: --> [Script](https://github.com/adbetin/proyecto-pruebas-miso4208/blob/master/Headless/2_invoice_spec.js)
 
-5. Ver reporte comportamiento pagos: --> [Script](https://github.com/adbetin/proyecto-pruebas-miso4208/blob/master/Pruebas_e2e/CasosdePruebas/cypress_generar_reporte.js)
+5. Ver reporte comportamiento pagos: --> [Script](https://github.com/adbetin/proyecto-pruebas-miso4208/blob/master/Headless/2_invoice_spec.js)
 
 #### Conclusiones y decisiones arquitecturales: 
 
