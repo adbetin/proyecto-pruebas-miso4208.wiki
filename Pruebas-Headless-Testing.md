@@ -12,7 +12,7 @@ Pruebas E2E Headless de enfoque funcional con el fin de detectar defectos en la 
 |----|-------------|-------------|-------------|-----------|-----------|
 |  1 | RH | Cypress | Login correcto| Acceder a la plataforma con un usuario registrado |esperado|
 |  2 | CRM | Cypress | Creación de terceros | Poder crear un cliente en la plataforma |esperado|
-|  3 | Financiero | Cypress | Creación de factura | Poder crear un borrador de factura | Fallido - Debido a la no carga adecuada del componente ckeditor para dolibarr 9.0|
+|  3 | Financiero | Cypress | Creación de factura | Poder crear un borrador de factura | Fallido |
 |  4 | Financiero | Cypress| Ver listado de borradores de factura | Poder ver listado de borradores de factura|esperado|
 |  5 | Financiero | Cypress| Ver reporte comportamiento pagos | Poder un reporte especifico del comportamiento de un pago de un cliente (tercero) |esperado|
 
@@ -33,6 +33,10 @@ El funcionamiento del sistema en la nube con la plataforma heroku, genera grados
 4. Ver listado de borradores de factura: --> [Script](https://github.com/adbetin/proyecto-pruebas-miso4208/blob/master/Headless/2_invoice_spec.js)
 
 5. Ver reporte comportamiento pagos: --> [Script](https://github.com/adbetin/proyecto-pruebas-miso4208/blob/master/Headless/2_invoice_spec.js)
+
+6. Resultado de la ejecución de los archivos
+
+![Resultado ejecución de pruebas](https://github.com/adbetin/proyecto-pruebas-miso4208/blob/master/Headless/resultadosHeaddles.jpeg)
 
 #### Conclusiones y decisiones arquitecturales: 
 
