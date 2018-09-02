@@ -36,7 +36,7 @@ El funcionamiento del sistema en la nube con la plataforma heroku, genera grados
 
 #### Conclusiones y decisiones arquitecturales: 
 
-1. El consumo de RAM y reqcursos de equipo para las pruebas headless representan menos recursos que la prueba con la UI misma.
+1. El consumo de RAM y recursos de máquina para las pruebas headless representan menos recursos que la prueba con la UI misma.
 2. Se plantea la arquitectura de la aplicación (App testing) para iniciar la construcción de la misma.
 
 
