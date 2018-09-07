@@ -80,8 +80,7 @@ Cliente de correco electronico móvil para android de código abierto escrita en
 | Horas persona                     | 2.5                                              |
 | Horas máquina                     | 2.5                                              |
 | Infraestructura                   | Local  |
-| Presupuesto de recurso de pruebas |$250000 por persona         
-                                  |
+| Presupuesto de recurso de pruebas |$250000 por persona                              |
 ### Objetivos del proceso de pruebas
 Pruebas Monkey  testing para evaluar el comportamiento de la interfaz gráfica y encontrar errores en la misma
 ### Módulos a probar 
