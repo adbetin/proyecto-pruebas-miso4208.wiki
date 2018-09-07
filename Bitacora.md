@@ -23,4 +23,5 @@
 |30/08/2018|Definición Arquitectura de pruebas Headless Testing| David Saavedra|
 |31/08/2018|Modificación de Arquitectura de pruebas Headless Testing| Rafael Medrano|
 |31/08/2018|Creación de documento de reporte Sprint 1| Rafael Medrano|
+|06/09/2018|Creación estrategia de pruebas| David Saavedra|
 
