@@ -38,3 +38,76 @@ Tipo de prueba:
 | Responsable de la prueba          | Rafael Medrano                                                                        |
 
 
+## Wikipedia Android
+### Descripción de la app bajo pruebas:
+Aplicación móvil para sistema operativo android de la popular enciclopedia libre, desarrollada utilizando JDK 8 y android studio
+### Contexto de ejecución del proceso de pruebas
+| Concepto                          |Valor                                             |
+|-----------------------------------|--------------------------------------------------|
+| Horas persona                     | 2.5                                              |
+| Horas máquina                     | 2.5                                              |
+| Infraestructura                   | Local  |
+| Presupuesto de recurso de pruebas |$250000 por persona                                           |
+### Objetivos del proceso de pruebas
+Pruebas Monkey  testing para evaluar el comportamiento de la interfaz gráfica y encontrar errores en la misma
+### Módulos a probar 
+Aplicación móvil android
+
+### Casos de prueba
+| Herramienta       | Funcionalidad |
+|-------------------|---------------------------------------------------------------------------------------------------------------------------------------------------|
+| Android studio  |01 Monkey testing |
+
+
+### Tipos y niveles de pruebas a realizar
+Niveles: sistema 
+
+Tipo de prueba:
+
+| Concepto                          | Valor                                                                                   |
+|-----------------------------------|-----------------------------------------------------------------------------------------|
+| Método de prueba                  | Computarizada utilizando Android studio                                                                                 |
+| Objetivo de la prueba             | Búsqueda de errores de UI |
+| Fecha de realización de la prueba | 06/09/2018                                                                              |
+| Responsable de la prueba          | David Saavedra                                                                       |
+
+## k9-mail Android
+### Descripción de la app bajo pruebas:
+Cliente de correco electronico móvil para android de código abierto escrita en Java junto con el SDK de Android Los requerimientos solicitados son por la aplicación son: Android SDK Build-tools 24.0.3 SDK Platform 24 Android Support Repository Android Support Library
+### Contexto de ejecución del proceso de pruebas
+| Concepto                          |Valor                                             |
+|-----------------------------------|--------------------------------------------------|
+| Horas persona                     | 2.5                                              |
+| Horas máquina                     | 2.5                                              |
+| Infraestructura                   | Local  |
+| Presupuesto de recurso de pruebas |$250000 por persona         
+                                  |
+### Objetivos del proceso de pruebas
+Pruebas Monkey  testing para evaluar el comportamiento de la interfaz gráfica y encontrar errores en la misma
+### Módulos a probar 
+Aplicación móvil android
+
+### Casos de prueba
+| Herramienta       | Funcionalidad |
+|-------------------|---------------------------------------------------------------------------------------------------------------------------------------------------|
+| Android studio  |01 Monkey testing |
+
+
+### Tipos y niveles de pruebas a realizar
+Niveles: sistema 
+
+Tipo de prueba:
+
+| Concepto                          | Valor                                                                                   |
+|-----------------------------------|-----------------------------------------------------------------------------------------|
+| Método de prueba                  | Computarizada utilizando Android studio                                                                                 |
+| Objetivo de la prueba             | Búsqueda de errores de UI |
+| Fecha de realización de la prueba | 06/09/2018                                                                              |
+| Responsable de la prueba          | Andrés Betin                                                                       |
+
+
+
+
+
+
+
