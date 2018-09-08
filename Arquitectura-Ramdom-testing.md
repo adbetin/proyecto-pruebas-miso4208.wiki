@@ -42,11 +42,11 @@ Adicional se instaló el emulador de Android Studio para realizar pruebas a las 
 
 ## 5. Diagrama de componentes - Ejecución Scripts
 
-![Diagrama de componentes](https://github.com/adbetin/proyecto-pruebas-miso4208/blob/master/Headless/arquitectura%201.PNG)
+![Diagrama de componentes](https://github.com/adbetin/proyecto-pruebas-miso4208/blob/master/arquitectura_random_testing/componentes_script.png)
 
 ## 7. Diagrama de despliegue - Ejecución Scripts
 
-![Despliegue](https://github.com/adbetin/proyecto-pruebas-miso4208/blob/master/Headless/arquitectura%202.PNG)
+![Despliegue](https://github.com/adbetin/proyecto-pruebas-miso4208/blob/master/arquitectura_random_testing/despliegue_script.png)
 
 ## 8. Infraestructura
 
@@ -54,11 +54,11 @@ Adicional se instaló el emulador de Android Studio para realizar pruebas a las 
 
 ## 9. Diagrama componentes Solución de Testing (TESTING APP)
 
-![Infraestructura](https://github.com/adbetin/proyecto-pruebas-miso4208/blob/master/Headless/componentesApp.png)
+![Infraestructura](https://github.com/adbetin/proyecto-pruebas-miso4208/blob/master/arquitectura_random_testing/componente_app.png)
 
 ## 10. Diagrama de despliegue de Solución de Testing (TESTING APP)
 
-![Infraestructura](https://github.com/adbetin/proyecto-pruebas-miso4208/blob/master/Headless/despliegueApp.png)
+![Infraestructura](https://github.com/adbetin/proyecto-pruebas-miso4208/blob/master/arquitectura_random_testing/despliegue_app.png)
 
 
 ## 11. Mockup (TESTING APP)
