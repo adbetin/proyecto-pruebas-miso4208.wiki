@@ -25,5 +25,8 @@
 |31/08/2018|Creación de documento de reporte Sprint 1| Rafael Medrano|
 |06/09/2018|Creación estrategia de pruebas| David Saavedra|
 |07/09/2018|Pruebas monkey testing android| David Saavedra|
+|07/09/2018|Pruebas Cypress con dolibarr| Rafael Medrano|
+|07/09/2018|Pruebas Gremlins-webdriver con dolibarr ERP/CRM| Rafael Medrano|
+|07/09/2018|Actualización documento de arquitectura| Rafael Medrano|
 
 
