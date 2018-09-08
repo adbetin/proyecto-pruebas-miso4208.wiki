@@ -8,7 +8,7 @@ David Saavedra
 Encontrar errores producto de interacciones poco convencionales con la interfaz gráfica de la aplicación
 
 ### Resultados
-
+![](https://github.com/adbetin/proyecto-pruebas-miso4208/blob/master/Pruebas%20Proyecto%20ramdom/Gif%20Android.gif)
 
 #### Conclusiones y decisiones arquitecturales: 
 
