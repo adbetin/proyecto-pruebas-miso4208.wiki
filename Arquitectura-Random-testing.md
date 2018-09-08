@@ -50,7 +50,7 @@ Adicional se instaló el emulador de Android Studio para realizar pruebas a las 
 
 ## 8. Infraestructura
 
-![Infraestructura](https://github.com/adbetin/proyecto-pruebas-miso4208/blob/master/Headless/infra.PNG)
+![Infraestructura](https://github.com/adbetin/proyecto-pruebas-miso4208/blob/master/arquitectura_random_testing/infraestructura.png)
 
 ## 9. Diagrama componentes Solución de Testing (TESTING APP)
 
