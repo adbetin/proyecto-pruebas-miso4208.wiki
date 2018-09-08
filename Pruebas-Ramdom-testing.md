@@ -27,7 +27,8 @@ Encontrar errores producto de interacciones poco convencionales con la interfaz 
 
 ![](https://github.com/adbetin/proyecto-pruebas-miso4208/blob/master/Pruebas%20Proyecto%20ramdom/anexosgremlins-test/prueba_Final_dolibar.png)
 <br>
-Falla presentada
+
+### **Falla presentada**
 
 ![](https://github.com/adbetin/proyecto-pruebas-miso4208/blob/master/Pruebas%20Proyecto%20ramdom/anexosgremlins-test/falladetectadawebdriver.png)
 <br>
