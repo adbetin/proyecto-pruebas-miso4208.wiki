@@ -36,6 +36,7 @@ Falla presentada
 3. Los tiempos de respuestas se mantienen (Entre 6 a 10 segundos)
 
 <br>
+
 ## Wikipedia para android
 ### Tester
 David Saavedra
