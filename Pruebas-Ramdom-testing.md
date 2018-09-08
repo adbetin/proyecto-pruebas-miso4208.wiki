@@ -14,11 +14,13 @@ Encontrar errores producto de interacciones poco convencionales con la interfaz 
 ![](https://github.com/adbetin/proyecto-pruebas-miso4208/blob/master/Pruebas%20Proyecto%20ramdom/anexos_cypress/clickEnCualquierSitio.png)
 
 <br>
+
 2. Cypress : LLenar campos aleatorios --> [Script](https://github.com/adbetin/proyecto-pruebas-miso4208/blob/master/Pruebas%20Proyecto%20ramdom/anexos_cypress/monkey_cypress_llenar_campos.js)
 
 ![](https://github.com/adbetin/proyecto-pruebas-miso4208/blob/master/Pruebas%20Proyecto%20ramdom/anexos_cypress/llenarCamposAleatorios.png)
 
 <br>
+
 3. Gremlins-webdriver: Click,Scroller,LLneado de datos --> [Script](https://github.com/adbetin/proyecto-pruebas-miso4208/blob/master/Pruebas%20Proyecto%20ramdom/anexosgremlins-test/dolibarr_gremlins-test.js)
 
 ![](https://github.com/adbetin/proyecto-pruebas-miso4208/blob/master/Pruebas%20Proyecto%20ramdom/anexosgremlins-test/pruebaGremLinsDolibar.png)
