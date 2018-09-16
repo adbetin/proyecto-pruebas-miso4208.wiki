@@ -29,9 +29,9 @@ Para los usuarios TESTER MÓVIL se instaló la herramienta CALABASH teniendo en 
 
 | Herramienta       | Funcionalidad | Tipo |
 |-------------------|------------------|------------------|
-| Cucumber | Login fallido (Módulo RH) | (Dolibarr) Web |
-| Cucumber | Login correcto (Módulo RH) | (Dolibarr)  Web |
-| Cucumber | Creación de Terceros (Módulo CRM) | (Dolibarr) Web |
+| Cucumber | Login correcto (Módulo RH) | (Dolibarr) Web |
+| Cucumber | Ver listado de tercero | (Dolibarr)  Web |
+| Cucumber | Ver detalle tercero (Módulo CRM) | (Dolibarr) Web |
 | Calabash | Login correcto | Wikipedia (Android studio) - Móvil |
 | Calabash | Buscar contenido | Wikipedia (Android studio) - Móvil |
 | Calabash | Bandeja de mensajes | K-9 Mail (Android studio) - Móvil |
