@@ -19,9 +19,9 @@ Pruebas BDT testing para evaluar el comportamiento de la interfaz gráfica y enc
 ### Escenarios de prueba
 | Herramienta       | Funcionalidad |
 |-------------------|---------------------------------------------------------------------------------------------------------------------------------------------------|
-| Cucumber  | Login fallido (Módulo RH)  |
-| Cucumber | Login correcto (Módulo RH)|
-| Cucumber | Creación de Terceros (Módulo CRM)|
+| Cucumber  | Login correcto (Módulo RH)  |
+| Cucumber | Listado de Terceros (Módulo CRM) |
+| Cucumber | Ver detalle de Tercero (Módulo CRM)|
 
 ### Tipos y niveles de pruebas a realizar
 Niveles: sistema 
