@@ -39,11 +39,11 @@ Para los usuarios TESTER MÓVIL se instaló la herramienta CALABASH teniendo en 
 
 ## 5. Diagrama de componentes - Ejecución Scripts
 
-![Diagrama de componentes](https://github.com/adbetin/proyecto-pruebas-miso4208/blob/master/arquitectura_random_testing/componentes_script.png)
+![Diagrama de componentes](https://github.com/adbetin/proyecto-pruebas-miso4208/blob/master/Arquitectura_BDT/componentes_scripts.png)
 
 ## 7. Diagrama de despliegue - Ejecución Scripts
 
-![Despliegue](https://github.com/adbetin/proyecto-pruebas-miso4208/blob/master/arquitectura_random_testing/despliegue_script.png)
+![Despliegue](https://github.com/adbetin/proyecto-pruebas-miso4208/blob/master/Arquitectura_BDT/despliegue_script.png)
 
 ## 8. Infraestructura
 
@@ -51,25 +51,12 @@ Para los usuarios TESTER MÓVIL se instaló la herramienta CALABASH teniendo en 
 
 ## 9. Diagrama componentes Solución de Testing (TESTING APP)
 
-![Infraestructura](https://github.com/adbetin/proyecto-pruebas-miso4208/blob/master/arquitectura_random_testing/componente_app.png)
+![Infraestructura](https://github.com/adbetin/proyecto-pruebas-miso4208/blob/master/Arquitectura_BDT/componentes_solucion.png)
 
 ## 10. Diagrama de despliegue de Solución de Testing (TESTING APP)
 
-![Infraestructura](https://github.com/adbetin/proyecto-pruebas-miso4208/blob/master/arquitectura_random_testing/despliegue_app.png)
+![Infraestructura](https://github.com/adbetin/proyecto-pruebas-miso4208/blob/master/Arquitectura_BDT/despliegue_solucion.png)
 
-
-## 11. Mockup (TESTING APP)
-
-![Mockup](https://github.com/adbetin/proyecto-pruebas-miso4208/blob/master/Headless/mockup.png)
-
-![Mockup](https://github.com/adbetin/proyecto-pruebas-miso4208/blob/master/arquitectura_random_testing/mockups1.png)
-
-![Mockup](https://github.com/adbetin/proyecto-pruebas-miso4208/blob/master/arquitectura_random_testing/mockups2.png)
-
-![Mockup](https://github.com/adbetin/proyecto-pruebas-miso4208/blob/master/arquitectura_random_testing/mockups3.png)
-
-![Mockup](https://github.com/adbetin/proyecto-pruebas-miso4208/blob/master/arquitectura_random_testing/mockups4.png)
-
-Avance
+Herramienta de pruebas
 
 ![Mockup](https://github.com/adbetin/proyecto-pruebas-miso4208/blob/master/arquitectura_random_testing/avance.png)
