@@ -57,6 +57,12 @@ Para los usuarios TESTER MÓVIL se instaló la herramienta CALABASH teniendo en 
 
 ![Infraestructura](https://github.com/adbetin/proyecto-pruebas-miso4208/blob/master/Arquitectura_BDT/despliegue_solucion.png)
 
-Herramienta de pruebas
+Estructura de carpetas
+
+![](https://github.com/adbetin/proyecto-pruebas-miso4208/blob/master/Arquitectura_BDT/estructura_carpetas.png)
+
+Herramienta de pruebas automatizadas
 
 ![Mockup](https://github.com/adbetin/proyecto-pruebas-miso4208/blob/master/arquitectura_random_testing/avance.png)
+
+![](https://github.com/adbetin/proyecto-pruebas-miso4208/blob/master/Arquitectura_BDT/prototipo_2.png)
