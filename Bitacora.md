@@ -33,5 +33,7 @@
 |14/09/2018|Prueba login correcto (Dolibarr) Cucumber| Rafael Medrano|
 |14/09/2018|Prueba listado de terceros (Dolibarr) Cucumber| Rafael Medrano|
 |14/09/2018|Prueba ver detalle tercero (Dolibarr) Cucumber| Rafael Medrano|
+|14/09/2018|Prueba Calabash wikipedia| David Saavedra|
+|14/09/2018|Prueba Calabash k9-mail| David Saavedra|
 
 
