@@ -5,22 +5,26 @@
      * [Arquitectura](https://github.com/adbetin/proyecto-pruebas-miso4208/wiki/Arquitectura-del-proyecto-pruebas-exploratorias)
      * [Resultados](https://github.com/adbetin/proyecto-pruebas-miso4208/wiki/Pruebas-exploratorias)
    * **E2E**
-     * [Estrategia de pruebas](https://github.com/adbetin/proyecto-pruebas-miso4208/wiki/Estrategia-de-pruebas-exploratorias)
-     * [Arquitectura](https://github.com/adbetin/proyecto-pruebas-miso4208/wiki/Arquitectura-del-proyecto-pruebas-exploratorias)
-     * [Resultados](https://github.com/adbetin/proyecto-pruebas-miso4208/wiki/Pruebas-exploratorias)
+     * [Estrategia de pruebas](https://github.com/adbetin/proyecto-pruebas-miso4208/wiki/Estrategia-de-pruebas-E2E-Testing)
+     * [Arquitectura](https://github.com/adbetin/proyecto-pruebas-miso4208/wiki/Arquitectura--E2E-Testing)
+     * [Resultados](https://github.com/adbetin/proyecto-pruebas-miso4208/wiki/Pruebas-E2E)
    * **HEADLESS**
-     * [Estrategia de pruebas](https://github.com/adbetin/proyecto-pruebas-miso4208/wiki/Estrategia-de-pruebas-exploratorias)
-     * [Arquitectura](https://github.com/adbetin/proyecto-pruebas-miso4208/wiki/Arquitectura-del-proyecto-pruebas-exploratorias)
-     * [Resultados](https://github.com/adbetin/proyecto-pruebas-miso4208/wiki/Pruebas-exploratorias)
+     * [Estrategia de pruebas](https://github.com/adbetin/proyecto-pruebas-miso4208/wiki/Estrategia-de-pruebas-Headless-Testing)
+     * [Arquitectura](https://github.com/adbetin/proyecto-pruebas-miso4208/wiki/Arquitectura-E2E-Testing-Headless)
+     * [Resultados](https://github.com/adbetin/proyecto-pruebas-miso4208/wiki/Pruebas-Headless-Testing)
  
 * Spring 2
 
   * **RANDOM**
-     * [Estrategia de pruebas](https://github.com/adbetin/proyecto-pruebas-miso4208/wiki/Estrategia-de-pruebas-exploratorias)
-     * [Arquitectura](https://github.com/adbetin/proyecto-pruebas-miso4208/wiki/Arquitectura-del-proyecto-pruebas-exploratorias)
-     * [Resultados](https://github.com/adbetin/proyecto-pruebas-miso4208/wiki/Pruebas-exploratorias)
+     * [Estrategia de pruebas](https://github.com/adbetin/proyecto-pruebas-miso4208/wiki/Estrategia-de-pruebas-Ramdom-testing)
+     * [Arquitectura](https://github.com/adbetin/proyecto-pruebas-miso4208/wiki/Arquitectura-Random-testing)
+     * [Resultados](https://github.com/adbetin/proyecto-pruebas-miso4208/wiki/Pruebas-Ramdom-testing)
+  * **BDT**
+     * [Estrategia de pruebas](https://github.com/adbetin/proyecto-pruebas-miso4208/wiki/Estrategia-de-pruebas-BDT)
+     * [Arquitectura](https://github.com/adbetin/proyecto-pruebas-miso4208/wiki/Arquitectura-BDT)
+     * [Resultados](https://github.com/adbetin/proyecto-pruebas-miso4208/wiki/Pruebas-BDT)
    * **VRT**
-     * [Estrategia de pruebas](https://github.com/adbetin/proyecto-pruebas-miso4208/wiki/Estrategia-de-pruebas-exploratorias)
-     * [Arquitectura](https://github.com/adbetin/proyecto-pruebas-miso4208/wiki/Arquitectura-del-proyecto-pruebas-exploratorias)
-     * [Resultados](https://github.com/adbetin/proyecto-pruebas-miso4208/wiki/Pruebas-exploratorias)
+     * [Estrategia de pruebas](https://github.com/adbetin/proyecto-pruebas-miso4208/wiki/Estrategia-de-pruebas-VRT)
+     * [Arquitectura](https://github.com/adbetin/proyecto-pruebas-miso4208/wiki/Arquitectura-VRT)
+     * [Resultados](https://github.com/adbetin/proyecto-pruebas-miso4208/wiki/Pruebas-VRT)
 
