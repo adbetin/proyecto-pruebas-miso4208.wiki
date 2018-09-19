@@ -1,6 +1,6 @@
 * [Inicio](https://github.com/adbetin/proyecto-pruebas-miso4208/wiki)
 * [Bitacora](https://github.com/adbetin/proyecto-pruebas-miso4208/wiki/Bitacora)
-* Spring 1
+* > SPRINT 1
    * **EXPLORATORIAS**   
      * [Estrategia de pruebas](https://github.com/adbetin/proyecto-pruebas-miso4208/wiki/Estrategia-de-pruebas-exploratorias)
      * [Arquitectura](https://github.com/adbetin/proyecto-pruebas-miso4208/wiki/Arquitectura-del-proyecto-pruebas-exploratorias)
@@ -14,7 +14,7 @@
      * [Arquitectura](https://github.com/adbetin/proyecto-pruebas-miso4208/wiki/Arquitectura-E2E-Testing-Headless)
      * [Resultados](https://github.com/adbetin/proyecto-pruebas-miso4208/wiki/Pruebas-Headless-Testing)
  
-* Spring 2
+* > SPRINT 2
 
   * **RANDOM**
      * [Estrategia de pruebas](https://github.com/adbetin/proyecto-pruebas-miso4208/wiki/Estrategia-de-pruebas-Ramdom-testing)
