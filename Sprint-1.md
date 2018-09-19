@@ -1,1 +1,0 @@
-Página del primer Sprint
