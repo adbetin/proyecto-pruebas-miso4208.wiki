@@ -1,4 +1,5 @@
 * [Inicio](https://github.com/adbetin/proyecto-pruebas-miso4208/wiki)
+* [Bitacora](https://github.com/adbetin/proyecto-pruebas-miso4208/wiki/Bitacora)
 * Spring 1
    * **PRUEBAS EXPLORATORIAS**   
      * [Estrategia de pruebas](https://github.com/adbetin/proyecto-pruebas-miso4208/wiki/Estrategia-de-pruebas-exploratorias)
