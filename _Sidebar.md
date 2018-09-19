@@ -1,7 +1,7 @@
 * [Inicio](https://github.com/adbetin/proyecto-pruebas-miso4208/wiki)
 * [Bitacora](https://github.com/adbetin/proyecto-pruebas-miso4208/wiki/Bitacora)
 * Spring 1
-   * **PRUEBAS EXPLORATORIAS**   
+   * **EXPLORATORIAS**   
      * [Estrategia de pruebas](https://github.com/adbetin/proyecto-pruebas-miso4208/wiki/Estrategia-de-pruebas-exploratorias)
      * [Arquitectura](https://github.com/adbetin/proyecto-pruebas-miso4208/wiki/Arquitectura-del-proyecto-pruebas-exploratorias)
      * [Resultados](https://github.com/adbetin/proyecto-pruebas-miso4208/wiki/Pruebas-exploratorias)
