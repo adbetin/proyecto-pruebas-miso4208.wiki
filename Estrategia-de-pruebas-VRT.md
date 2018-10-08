@@ -12,16 +12,14 @@ Es una aplicación ERP CRM que maneja contactos, proveedores, facturas, ordenes,
 ### Objetivos del proceso de pruebas
 Pruebas VRT para encontrar regresiones en términos de la interfaz de usuario entre la versión anterior de Dolibar y la versión Alfa
 ### Módulos a probar 
-1. Módulo de Recursos Humanos (RH).<br>
-2. Módulo facturación.<br>
-3. Módulo CRM
+1. Módulo CRM
 
 ### Escenarios de prueba
 | Herramienta       | Funcionalidad |
 |-------------------|---------------------------------------------------------------------------------------------------------------------------------------------------|
-| Resemble.js  | Login correcto (Módulo RH)  |
-| Resemble.js | Listado de Terceros (Módulo CRM) |
-| Resemble.js | Ver detalle de Tercero (Módulo CRM)|
+| Resemble.js | Comparar cambios de interfaz en login |
+| Resemble.js  | Comparar cambios en el listado de terceros  (Módulo CRM)|
+| Resemble.js | Comparar cambios en el detalle de Tercero (Módulo CRM)|
 
 ### Tipos y niveles de pruebas a realizar
 Niveles: sistema 
