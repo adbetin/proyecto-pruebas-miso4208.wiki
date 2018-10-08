@@ -35,6 +35,9 @@
 |14/09/2018|Prueba ver detalle tercero (Dolibarr) Cucumber| Rafael Medrano|
 |14/09/2018|Prueba Calabash wikipedia| David Saavedra|
 |14/09/2018|Prueba Calabash k9-mail| David Saavedra|
-|21/09/2018|Estrategia de pruebas VRT| David Saavedra|
-
-
+|21/09/2018|Estrategia de pruebas VRT| Rafael Medrano|
+|22/09/2018|Arquitectura de pruebas VRT| Rafael Medrano|
+|22/09/2018|Arquitectura de pruebas VRT| Rafael Medrano|
+|28/09/2018|Ejecución de pruebas sobre | Rafael Medrano|
+|29/09/2018|Registro de resultados| Rafael Medrano|
+|07/08/2018|Creación de documento de reporte de Sprint 3| Rafael Medrano|
