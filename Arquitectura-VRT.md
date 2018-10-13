@@ -48,10 +48,10 @@ Para los usuarios TESTER WEB se instaló la herramienta Cypress y ResembleJS ten
 
 Estructura de carpetas
 
-![](https://github.com/adbetin/proyecto-pruebas-miso4208/blob/master/Arquitectura_BDT/estructura_carpetas.png)
+![](https://github.com/adbetin/proyecto-pruebas-miso4208/blob/master/Arquitectura_VRT/codigo_VRT.png)
 
-Herramienta de pruebas automatizadas
+Herramienta de pruebas automatizadas (Interfaces)
 
-![Mockup](https://github.com/adbetin/proyecto-pruebas-miso4208/blob/master/arquitectura_random_testing/avance.png)
+![Mockup](https://github.com/adbetin/proyecto-pruebas-miso4208/blob/master/Arquitectura_VRT/interfaz_01.png)
 
-![](https://github.com/adbetin/proyecto-pruebas-miso4208/blob/master/Arquitectura_BDT/prototipo_2.png)
+![](https://github.com/adbetin/proyecto-pruebas-miso4208/blob/master/Arquitectura_VRT/interfaz_05.png)
