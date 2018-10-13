@@ -5,8 +5,8 @@ Aplicación móvil para sistema operativo android de la popular enciclopedia lib
 ### Contexto de ejecución del proceso de pruebas
 | Concepto                          |Valor                                             |
 |-----------------------------------|--------------------------------------------------|
-| Horas persona                     | 2.5                                              |
-| Horas máquina                     | 2.5                                              |
+| Horas persona                     | 6                                              |
+| Horas máquina                     | 10                                          |
 | Infraestructura                   | Local o máquinas de aws en caso de ser requerido |
 | Presupuesto de recurso de pruebas |$250000 por persona                                           |
 
