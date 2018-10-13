@@ -24,6 +24,21 @@ Imagen Modificada
 
 ![](https://github.com/adbetin/proyecto-pruebas-miso4208/blob/master/Prueba_vrt/diff_listaterceros.png)
 
+### Aplicación Testing
+
+1. Cypress
+
+![](https://github.com/adbetin/proyecto-pruebas-miso4208/blob/master/Arquitectura_VRT/interfaz_02.png)
+
+2. ResembleJS
+
+![](https://github.com/adbetin/proyecto-pruebas-miso4208/blob/master/Arquitectura_VRT/interfaz_03.png)
+
+<br>
+
+![](https://github.com/adbetin/proyecto-pruebas-miso4208/blob/master/Arquitectura_VRT/interfaz_04.png)
+
+
 #### Conclusiones y decisiones arquitecturales: 
 
 1. Las comparaciones de interfaz mostraron diferencias luego de realizar modificaciones en la aplicacion de dolibarr subido a heroku
