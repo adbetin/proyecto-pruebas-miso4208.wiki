@@ -17,5 +17,6 @@ Generar datos de SQL que sean realistas y puedan ser aplicados directamente en l
 
 #### Conclusiones y decisiones arquitecturales: 
 
-1. Las comparaciones de interfaz mostraron diferencias luego de realizar modificaciones en la aplicacion de dolibarr subido a heroku
-2. Los tiempos de respuestas se mantienen (Entre 6 a 10 segundos)
+1. La arquitetura funciona, se generan los datos en la interfaz y en la API
+2. Los tiempos de respuesta son dependientes de la cantidad de filas
+3. La arquitectura se puede extenser para exportar los datos en otros formatos
