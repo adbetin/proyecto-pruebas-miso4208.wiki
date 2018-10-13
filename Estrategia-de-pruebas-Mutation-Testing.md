@@ -9,8 +9,10 @@ Aplicación móvil para sistema operativo android de la popular enciclopedia lib
 | Horas máquina                     | 2.5                                              |
 | Infraestructura                   | Local o máquinas de aws en caso de ser requerido |
 | Presupuesto de recurso de pruebas |$250000 por persona                                           |
+
 ### Objetivos del proceso de pruebas
 Pruebas mutantes para validar la efectividad de la suite de pruebas de una aplicacion.
+
 ### Módulos a probar 
 1. Aplicación móvil android
 
@@ -27,7 +29,7 @@ Tipo de prueba:
 | Concepto                          | Valor                                                                                   |
 |-----------------------------------|-----------------------------------------------------------------------------------------|
 | Método de prueba                  | Computarizada utilizando MDROID+                                                                                 |
-| Objetivo de la prueba             | Búsqueda de regresiones UI |
+| Objetivo de la prueba             | Validar efectividad de suite de pruebas |
 | Fecha de realización de la prueba | 04/10/2018                                                                              |
 | Responsable de la prueba          | Andrés Betín                                                                     |
 
