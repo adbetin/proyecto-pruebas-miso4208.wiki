@@ -37,7 +37,16 @@
 |14/09/2018|Prueba Calabash k9-mail| David Saavedra|
 |21/09/2018|Estrategia de pruebas VRT| Rafael Medrano|
 |22/09/2018|Arquitectura de pruebas VRT| Rafael Medrano|
-|22/09/2018|Arquitectura de pruebas VRT| Rafael Medrano|
 |28/09/2018|Ejecución de pruebas VRT | Rafael Medrano|
-|29/09/2018|Registro de resultados| Rafael Medrano|
+|29/09/2018|Registro de resultados VRT | Rafael Medrano|
 |07/08/2018|Creación de documento de reporte de Sprint 3| Rafael Medrano|
+|08/10/2018|Estrategia de pruebas Generación de datos| David Saavedra|
+|09/10/2018|Arquitectura de pruebas Generación de datos| David Saavedra|
+|10/10/2018|Ejecución de pruebas Generación de datos | David Saavedra|
+|12/10/2018|Registro de resultados Generación de datos | David Saavedra|
+|12/10/2018|Actualización de documento de reporte de Sprint 3 | David Saavedra|
+|09/10/2018|Estrategia de pruebas Generación de datos| Andres Betin|
+|12/10/2018|Arquitectura de pruebas Generación de datos| Andres Betin|
+|12/10/2018|Ejecución de pruebas Generación de datos | Andres Betin|
+|12/10/2018|Registro de resultados Generación de datos | Andres Betin|
+|13/10/2018|Actualización de documento de reporte de Sprint 3 | Andres Betin|
