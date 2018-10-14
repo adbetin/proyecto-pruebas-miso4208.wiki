@@ -33,7 +33,5 @@
      * [Arquitectura](https://github.com/adbetin/proyecto-pruebas-miso4208/wiki/Arquitectura-Generaci%C3%B3n-automatica-de-datos)
    * **Mutation Testing**
      * [Estrategia de pruebas](https://github.com/adbetin/proyecto-pruebas-miso4208/wiki/Estrategia-de-pruebas-Mutation-Testing)
-
-
-
+     * [Arquitectura](https://github.com/adbetin/proyecto-pruebas-miso4208/wiki/Arquitectura-Mutation-Testing)
 
