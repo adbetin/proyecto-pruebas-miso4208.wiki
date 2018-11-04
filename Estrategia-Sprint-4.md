@@ -77,6 +77,6 @@ Tipo de prueba:
 |-----------------------------------|-----------------------------------------------------------------------------------------|
 | Método de prueba                  | Computarizada utilizando MDROID+                                                                                 |
 | Objetivo de la prueba             | Validar efectividad de suite de pruebas |
-| Fecha de realización de la prueba | 04/10/2018                                                                              |
+| Fecha de realización de la prueba | 01/11/2018                                                                              |
 | Responsable de la prueba          | Andrés Betín                                                                     |
                                                               |
