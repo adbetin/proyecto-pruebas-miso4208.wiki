@@ -38,3 +38,10 @@
      * [Estrategia de pruebas](https://github.com/adbetin/proyecto-pruebas-miso4208/wiki/Estrategia-de-pruebas-Mutation-Testing)
      * [Arquitectura](https://github.com/adbetin/proyecto-pruebas-miso4208/wiki/Arquitectura-Mutation-Testing)
      * [Resultados](https://github.com/adbetin/proyecto-pruebas-miso4208/wiki/Pruebas-Mutation-Testing)
+
+* > SPRINT 4
+
+     * [Estrategia de pruebas](https://github.com/adbetin/proyecto-pruebas-miso4208/wiki/Estrategia-de-pruebas-VRT)
+     * [Arquitectura](https://github.com/adbetin/proyecto-pruebas-miso4208/wiki/Arquitectura-VRT)
+     * [Resultados](https://github.com/adbetin/proyecto-pruebas-miso4208/wiki/Pruebas-VRT)
+
