@@ -50,3 +50,13 @@
 |12/10/2018|Ejecución de pruebas Generación de datos | Andres Betin|
 |12/10/2018|Registro de resultados Generación de datos | Andres Betin|
 |13/10/2018|Actualización de documento de reporte de Sprint 3 | Andres Betin|
+|01/11/2018|Creación de prototipos para la creación del Plan de pruebas en la plataforma | Rafael Medrano|
+|01/11/2018|Ejecución de pruebas de Generación de Datos con BDD | David Saavedra|
+|02/11/2018|Actualización de documento de reporte de Sprint 4 | Rafael Medrano |
+|02/11/2018|Actualización de documento de reporte de Sprint 4 | David Saavedra|
+|01/11/2018|Creación de modelo de ejecución de pruebas en la plataforma | Andres Betin|
+|01/11/2018|Visualización de la consola de la ejecución de las pruebas | Andres Betin|
+|02/11/2018|Creación de reporte generico para cualquier tipo de prueba | Andres Betin|
+|03/11/2018|Actualización de documento de reporte de Sprint 4 | Andres Betin|
+
+
