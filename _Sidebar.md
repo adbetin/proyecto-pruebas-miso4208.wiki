@@ -41,7 +41,7 @@
 
 * > SPRINT 4
 
-     * [Estrategia de pruebas](https://github.com/adbetin/proyecto-pruebas-miso4208/wiki/Estrategia-de-pruebas-VRT)
+     * [Estrategia de pruebas](https://github.com/adbetin/proyecto-pruebas-miso4208/wiki/Estrategia-Sprint-4)
      * [Arquitectura](https://github.com/adbetin/proyecto-pruebas-miso4208/wiki/Arquitectura-VRT)
      * [Resultados](https://github.com/adbetin/proyecto-pruebas-miso4208/wiki/Pruebas-VRT)
 
