@@ -11,6 +11,7 @@ Se proyecta iniciar el desarrollo de las siguientes funcionalidades obedeciendo 
 * Visualización de eventos de la consola en la plataforma.
 * Integración de generación de datos con BDD.
 * Envío de correos electrónicos.
+* Despliegue en AWS Amazon.
 
 <hr>
 
