@@ -47,7 +47,8 @@
 
 * > SPRINT 5
 
-     * [Estrategia de pruebas](https://github.com/adbetin/proyecto-pruebas-miso4208/wiki/Estrategia-Sprint-4)
-     * [Arquitectura](https://github.com/adbetin/proyecto-pruebas-miso4208/wiki/Arquitectura-Sprint4)
-     * [Resultados](https://github.com/adbetin/proyecto-pruebas-miso4208/wiki/Prueba-Sprint-4)
+     * [Estrategia de pruebas](https://github.com/adbetin/proyecto-pruebas-miso4208/wiki/Estrategia-Sprint-5)
+     * [Arquitectura](https://github.com/adbetin/proyecto-pruebas-miso4208/wiki/Arquitectura-Sprint5)
+     * [Resultados](https://github.com/adbetin/proyecto-pruebas-miso4208/wiki/Prueba-Sprint5)
+     * [Presentación](https://github.com/adbetin/proyecto-pruebas-miso4208/wiki/Presentacion)
 
